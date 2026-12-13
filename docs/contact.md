@@ -14,7 +14,7 @@ Request Body :
 {
   "first_name": "yuli",
   "last_name": "anto",
-  "email": "yuli@pzn.com",
+  "email": "yui@gmail.com",
   "phone": "32423423434"
 }
 ```
@@ -27,7 +27,7 @@ Response Body Success :
     "id": 1,
     "first_name": "yuli",
     "last_name": "anto",
-    "email": "yuli@pzn.com",
+    "email": "yui@gmail.com",
     "phone": "32423423434"
   }
 }
@@ -55,7 +55,7 @@ Request Body :
 {
   "first_name": "yuli",
   "last_name": "anto",
-  "email": "yuli@pzn.com",
+  "email": "yui@gmail.com",
   "phone": "32423423434"
 }
 ```
@@ -68,7 +68,7 @@ Response Body Success :
     "id": 1,
     "first_name": "yyuli",
     "last_name": "anto",
-    "email": "yuli@pzn.com",
+    "email": "yui@gmail.com",
     "phone": "32423423434"
   }
 }
@@ -98,7 +98,7 @@ Response Body Success :
     "id": 1,
     "first_name": "yuli",
     "last_name": "anto",
-    "email": "yuli@pzn.com",
+    "email": "yui@gmail.com",
     "phone": "32423423434"
   }
 }
@@ -137,14 +137,14 @@ Response Body Success :
       "id": 1,
       "first_name": "yuli",
       "last_name": "anto",
-      "email": "yuli@pzn.com",
+      "email": "yui@gmail.com",
       "phone": "32423423434"
     },
     {
       "id": 2,
       "first_name": "yuli",
       "last_name": "anto",
-      "email": "yuli@pzn.com",
+      "email": "yui@gmail.com",
       "phone": "32423423434"
     }
   ],

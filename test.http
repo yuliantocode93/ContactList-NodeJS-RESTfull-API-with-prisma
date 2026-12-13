@@ -24,14 +24,14 @@ Accept: application/json
 GET http://localhost:3000/api/users/current
 Content-Type: application/json
 Accept: application/json
-Authorization: 19dfc22d-4545-45a9-9b36-ec0fc3fee291
+Authorization: f56cbf1b-5f17-4d0a-ba9f-f3bcdba5b444
 
 ###
 
 PATCH http://localhost:3000/api/users/current
 Content-Type: application/json
 Accept: application/json
-Authorization: 19dfc22d-4545-45a9-9b36-ec0fc3fee291
+Authorization: f56cbf1b-5f17-4d0a-ba9f-f3bcdba5b444
 
 {
   "name" : "yulianto"
@@ -42,19 +42,19 @@ Authorization: 19dfc22d-4545-45a9-9b36-ec0fc3fee291
 DELETE http://localhost:3000/api/users/logout
 Content-Type: application/json
 Accept: application/json
-Authorization: 19dfc22d-4545-45a9-9b36-ec0fc3fee291
+Authorization: 9d0da04e-226b-494d-92e2-3fc40b85bd57
 
 ###
 
 POST http://localhost:3000/api/contacts
 Content-Type: application/json
 Accept: application/json
-Authorization: 19dfc22d-4545-45a9-9b36-ec0fc3fee291
+Authorization: f56cbf1b-5f17-4d0a-ba9f-f3bcdba5b444
 
 {
-  "first_name" : "Joko",
-  "last_name" : "Morro",
-  "email" : "joko@pzn.com",
+  "first_name" : "yui",
+  "last_name" : "anto",
+  "email" : "yui@gmail.com",
   "phone" : "324234234234"
 }
 
@@ -63,26 +63,26 @@ Authorization: 19dfc22d-4545-45a9-9b36-ec0fc3fee291
 GET http://localhost:3000/api/contacts
 Content-Type: application/json
 Accept: application/json
-Authorization: 19dfc22d-4545-45a9-9b36-ec0fc3fee291
+Authorization: f56cbf1b-5f17-4d0a-ba9f-f3bcdba5b444
 
 ###
 
 GET http://localhost:3000/api/contacts/317
 Content-Type: application/json
 Accept: application/json
-Authorization: 19dfc22d-4545-45a9-9b36-ec0fc3fee291
+Authorization: f56cbf1b-5f17-4d0a-ba9f-f3bcdba5b444
 
 ### Update
 
 PUT http://localhost:3000/api/contacts/317
 Content-Type: application/json
 Accept: application/json
-Authorization: 19dfc22d-4545-45a9-9b36-ec0fc3fee291
+Authorization: f56cbf1b-5f17-4d0a-ba9f-f3bcdba5b444
 
 {
-  "first_name": "Rully",
-  "last_name": "Nugraha",
-  "email": "rully@pzn.com",
+  "first_name": "yui",
+  "last_name": "anto",
+  "email": "yui@gmail.com",
   "phone": "324234234234"
 }
 
@@ -91,14 +91,14 @@ Authorization: 19dfc22d-4545-45a9-9b36-ec0fc3fee291
 DELETE http://localhost:3000/api/contacts/317
 Content-Type: application/json
 Accept: application/json
-Authorization: 19dfc22d-4545-45a9-9b36-ec0fc3fee291
+Authorization: 
 
 ### Create Address
 
 POST http://localhost:3000/api/contacts/316/addresses
 Content-Type: application/json
 Accept: application/json
-Authorization: 19dfc22d-4545-45a9-9b36-ec0fc3fee291
+Authorization: f56cbf1b-5f17-4d0a-ba9f-f3bcdba5b444
 
 {
   "street" : "Kantor",
@@ -114,7 +114,7 @@ Authorization: 19dfc22d-4545-45a9-9b36-ec0fc3fee291
 GET http://localhost:3000/api/contacts/316/addresses
 Content-Type: application/json
 Accept: application/json
-Authorization: 19dfc22d-4545-45a9-9b36-ec0fc3fee291
+Authorization: 
 
 
 ### Get Address
@@ -122,14 +122,14 @@ Authorization: 19dfc22d-4545-45a9-9b36-ec0fc3fee291
 GET http://localhost:3000/api/contacts/316/addresses/46
 Content-Type: application/json
 Accept: application/json
-Authorization: 19dfc22d-4545-45a9-9b36-ec0fc3fee291
+Authorization: 
 
 ### Update Address
 
 PUT http://localhost:3000/api/contacts/316/addresses/46
 Content-Type: application/json
 Accept: application/json
-Authorization: 19dfc22d-4545-45a9-9b36-ec0fc3fee291
+Authorization: f56cbf1b-5f17-4d0a-ba9f-f3bcdba5b444
 
 {
   "street" : "Kantor Bekerja",
@@ -144,4 +144,4 @@ Authorization: 19dfc22d-4545-45a9-9b36-ec0fc3fee291
 DELETE http://localhost:3000/api/contacts/316/addresses/46
 Content-Type: application/json
 Accept: application/json
-Authorization: 19dfc22d-4545-45a9-9b36-ec0fc3fee291
+Authorization: 
