@@ -24,14 +24,14 @@ Accept: application/json
 GET http://localhost:3000/api/users/current
 Content-Type: application/json
 Accept: application/json
-Authorization: f56cbf1b-5f17-4d0a-ba9f-f3bcdba5b444
+Authorization: d2af04c4-256d-4474-930c-759c797cf12c
 
 ###
 
 PATCH http://localhost:3000/api/users/current
 Content-Type: application/json
 Accept: application/json
-Authorization: f56cbf1b-5f17-4d0a-ba9f-f3bcdba5b444
+Authorization: d2af04c4-256d-4474-930c-759c797cf12c
 
 {
   "name" : "yulianto"
@@ -49,7 +49,7 @@ Authorization: 9d0da04e-226b-494d-92e2-3fc40b85bd57
 POST http://localhost:3000/api/contacts
 Content-Type: application/json
 Accept: application/json
-Authorization: f56cbf1b-5f17-4d0a-ba9f-f3bcdba5b444
+Authorization: d2af04c4-256d-4474-930c-759c797cf12c
 
 {
   "first_name" : "yui",
@@ -63,42 +63,42 @@ Authorization: f56cbf1b-5f17-4d0a-ba9f-f3bcdba5b444
 GET http://localhost:3000/api/contacts
 Content-Type: application/json
 Accept: application/json
-Authorization: f56cbf1b-5f17-4d0a-ba9f-f3bcdba5b444
+Authorization: d2af04c4-256d-4474-930c-759c797cf12c
 
 ###
 
-GET http://localhost:3000/api/contacts/317
+GET http://localhost:3000/api/contacts/183
 Content-Type: application/json
 Accept: application/json
-Authorization: f56cbf1b-5f17-4d0a-ba9f-f3bcdba5b444
+Authorization: d2af04c4-256d-4474-930c-759c797cf12c
 
 ### Update
 
-PUT http://localhost:3000/api/contacts/317
+PUT http://localhost:3000/api/contacts/182
 Content-Type: application/json
 Accept: application/json
-Authorization: f56cbf1b-5f17-4d0a-ba9f-f3bcdba5b444
+Authorization: d2af04c4-256d-4474-930c-759c797cf12c
 
 {
-  "first_name": "yui",
+  "first_name": "yui yui",
   "last_name": "anto",
-  "email": "yui@gmail.com",
+  "email": "yuiyui@gmail.com",
   "phone": "324234234234"
 }
 
 ### Delete Contact
 
-DELETE http://localhost:3000/api/contacts/317
+DELETE http://localhost:3000/api/contacts/
 Content-Type: application/json
 Accept: application/json
 Authorization: 
 
 ### Create Address
 
-POST http://localhost:3000/api/contacts/316/addresses
+POST http://localhost:3000/api/contacts/182/addresses
 Content-Type: application/json
 Accept: application/json
-Authorization: f56cbf1b-5f17-4d0a-ba9f-f3bcdba5b444
+Authorization: d2af04c4-256d-4474-930c-759c797cf12c
 
 {
   "street" : "Kantor",
@@ -111,25 +111,25 @@ Authorization: f56cbf1b-5f17-4d0a-ba9f-f3bcdba5b444
 
 ### List Addresses
 
-GET http://localhost:3000/api/contacts/316/addresses
+GET http://localhost:3000/api/contacts/182/addresses
 Content-Type: application/json
 Accept: application/json
-Authorization: 
+Authorization: d2af04c4-256d-4474-930c-759c797cf12c
 
 
 ### Get Address
 
-GET http://localhost:3000/api/contacts/316/addresses/46
+GET http://localhost:3000/api/contacts/182/addresses/14
 Content-Type: application/json
 Accept: application/json
-Authorization: 
+Authorization: d2af04c4-256d-4474-930c-759c797cf12c
 
 ### Update Address
 
-PUT http://localhost:3000/api/contacts/316/addresses/46
+PUT http://localhost:3000/api/contacts/182/addresses/14
 Content-Type: application/json
 Accept: application/json
-Authorization: f56cbf1b-5f17-4d0a-ba9f-f3bcdba5b444
+Authorization: d2af04c4-256d-4474-930c-759c797cf12c
 
 {
   "street" : "Kantor Bekerja",
